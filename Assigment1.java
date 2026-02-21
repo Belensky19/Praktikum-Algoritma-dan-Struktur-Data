@@ -7,7 +7,7 @@ public class Assigment1 {
         double finalScore;
 
         System.out.println("=====================");
-        System.out.print("Enter Assignment Score: ");
+        System.out.print(" Assignment Score: ");
         assignment = sc.nextInt();
         System.out.print("Quiz: ");
         quiz = sc.nextInt();
